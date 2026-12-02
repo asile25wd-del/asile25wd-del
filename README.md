@@ -23,5 +23,5 @@
 
 ### Контакты
 
-Почта: asile25wd-del25wd@gmail.com · Telegram: [Classified0451](https://t.me/Classified0451)
+Почта: asile25wd@gmail.com · Telegram: [Classified0451](https://t.me/Classified0451)
 
